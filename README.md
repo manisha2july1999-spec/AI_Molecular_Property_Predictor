@@ -37,4 +37,5 @@ streamlit run app.py
 
 
 ## Author
-Abhay Verma
+Manisha singh
+
